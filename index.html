@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08111f">
+<title>Smart Traffic Signal Optimizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="container">
+<header class="hero">
+  <div class="topline"><span class="status-dot"></span> SMART TRAFFIC CONTROL <span class="live-pill">OPTIMIZER</span></div>
+  <h1>Traffic Signal<br><span>Optimizer</span></h1>
+  <p>Analyze lane density and prioritize emergency vehicles with a clear, intelligent clearance sequence.</p>
+  <div class="hero-stats">
+    <div><strong>04</strong><span>Active lanes</span></div><div><strong>01</strong><span>Priority engine</span></div><div><strong>1000+</strong><span>Emergency boost</span></div>
+  </div>
+</header>
+
+<section class="card input-card">
+  <div class="section-heading"><div><span class="eyebrow">INPUT CONTROL</span><h2>Traffic conditions</h2></div><span class="step-label">STEP 01 / 02</span></div>
+  <div id="lanes" class="lane-grid"></div>
+  <button id="optimizeBtn" class="primary-btn"><span>Optimize traffic flow</span><span class="btn-arrow">→</span></button>
+</section>
+
+<section id="statusSection" class="card hidden">
+  <div class="section-heading"><div><span class="eyebrow">ANALYTICS</span><h2>Current traffic status</h2></div><span id="summaryBadge" class="summary-badge">READY</span></div>
+  <div id="statusGrid" class="result-grid"></div>
+</section>
+
+<section id="sequenceSection" class="card hidden">
+  <div class="section-heading"><div><span class="eyebrow">DECISION ENGINE</span><h2>Clearance sequence</h2></div><span class="step-label">STEP 02 / 02</span></div>
+  <div id="sequence"></div>
+</section>
+
+<footer><span>SMART TRAFFIC SIGNAL OPTIMIZER</span><span>Decision model • Density + Emergency priority</span></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
